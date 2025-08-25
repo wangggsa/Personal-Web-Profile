@@ -9,13 +9,18 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #e3e2df;
+    --foreground: #141619;
   }
+}
+
+html {
+  scroll-behavior: smooth;
+  cursor: default;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Poppins' , sans-serif;
 }
